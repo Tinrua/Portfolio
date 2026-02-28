@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="title" content="Pham Trung Tin - Full Stack Developer Portfolio">
+    <meta name="description" content="Discover Pham Trung Tin's professional portfolio showcasing expertise in full-stack development, web applications, and innovative solutions. Explore projects, skills, and achievements.">
+    <meta name="keywords" content="Pham Trung Tin, Full Stack Developer, Portfolio, Web Development, React.js, Frontend, Backend, Software Engineer, Professional Portfolio, Innovative Solutions, portfolio website, trung tin">
+    <meta name="author" content="Pham Trung Tin">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./assets/img/favicon.png">
+    <title>Pham Trung Tin Portfolio</title>
+
+    <!--=================== Main CSS ====================-->
+    <link rel="stylesheet" href="main.css">
+
+    <!--=================== Google Fonts ====================-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!--=================== Remixicons ====================-->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!--=================== SwiperJS CSS ====================-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!--=================== Header ====================-->
+    <header id="header" class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav__brand">
+                    <i class="ri-code-s-slash-line"></i> Phạm
+                    <span>Trung Tín</span>
+                </div>
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#hero" class="nav__link">Trang Chủ</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#about" class="nav__link">Về Tôi</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#qualification" class="nav__link">Trình độ chuyên môn</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#services" class="nav__link">Kỹ năng chuyên môn</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#project" class="nav__link">Dự án</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="https://www.facebook.com/pham.tin.739065" class="nav__link">Facebook</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#contact" class="nav__link">Thông tin liên hệ</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="nav__toggle">
+                    <i id="nav-toggle" class="ri-menu-3-line"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!--=================== main ====================-->
+    <main class="main">
+        <!--=================== Hero ====================-->
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="d-grid hero__wrapper">
+                    <div class="hero__content">
+                        <h1 class="hero__title">Xin chào, tôi tên là Phạm Trung Tín</h1>
+                        <h2 id="typewriter" style="font-size: 25px; font-weight: bold; color: #1e90ff; border-right: 2px solid #1e90ff; white-space: nowrap; overflow: hidden; display: inline-block;">
+                        </h2>
+                        <p style="margin-top:15px;" class="hero__description">Tôi là một Web Developer được chứng nhận và là sinh viên ngành Khoa học Máy tính, đam mê xây dựng các website và ứng dụng web hướng đến trải nghiệm người dùng. Thành thạo nhiều ngôn ngữ lập trình, tôi tập trung tạo ra các website
+                            chất lượng cao, responsive và có giao diện đẹp mắt. Tôi là người học hỏi nhanh và yêu thích giải quyết vấn đề, luôn được thúc đẩy bởi sự sáng tạo và tư duy chiến lược. Hiện tại, tôi đang tìm kiếm cơ hội để đóng góp kỹ năng
+                            của mình và hợp tác trong các dự án năng động.
+                        </p>
+                        <a href="assets/img/CV.pdf" target="_blank" class="btn--primary" style="padding:1.5rem 4rem;margin-bottom:10px;display:inline-block;">
+Xem CV
+</a>
+
+
+
+
+                    </div>
+                    <img src="assets/img/toi.jpg" alt="Hamza" class="hero__img">
+                </div>
+            </div>
+        </section>
+        <!--=================== About ====================-->
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Về tôi</h2>
+                    <span class="section__subtitle">Tôi là ai</span>
+                </div>
+                <div class="d-grid about__wrapper">
+                    <div class="about__content">
+                        <h3 class="about__title">Tôi làm về Software Developer.</h3>
+                        <p class="about__description">Tôi tập trung mạnh vào việc tạo ra các giải pháp phần mềm trực quan và hiệu quả nhằm đáp ứng nhu cầu của khách hàng và người dùng cuối. Khi không lập trình, tôi thường cập nhật những xu hướng công nghệ mới nhất và cải thiện kỹ
+                            năng của mình. Tôi luôn sẵn sàng đón nhận những thử thách mới và làm việc cùng đội nhóm để mang lại những kết quả tốt nhất.
+                        </p>
+                        <a href="#qualification" class="btn btn--primary">Tìm Hiểu Thêm</a>
+                    </div>
+                    <div class="skills">
+                        <h3 class="skills__title">Các công nghệ tôi sử dụng:</h3>
+                        <div class="skills__wrapper">
+                            <div class="skills__content">
+                                <h4 class="skills__subtitle">Backend</h4>
+                                <ul class="skills__list">
+
+                                    <li class="skills__item"><i class="ri-arrow-right-s-fill"></i> Python
+                                    </li>
+                                    <li class="skills__item"><i class="ri-arrow-right-s-fill"></i> Java
+                                    </li>
+
+                                </ul>
+                            </div>
+                            <div class="skills__content">
+                                <h4 class="skills__subtitle">Frontend</h4>
+                                <ul class="skills__list">
+                                    <li class="skills__item"><i class="ri-arrow-right-s-fill"></i> HTML
+                                    </li>
+                                    <li class="skills__item"><i class="ri-arrow-right-s-fill"></i> CSS
+                                    </li>
+                                    <li class="skills__item"><i class="ri-arrow-right-s-fill"></i> JavaScript
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--=================== Qualification ====================-->
+        <section id="qualification" class="section qualification">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Trình độ chuyên môn</h2>
+                    <span class="section__subtitle">Kinh nghiệm & Học vấn</span>
+                </div>
+                <!--============== Professional Experience ============-->
+                <div class="qualification__wrapper">
+                    <h3 class="qualification__name">
+                        <i class="ri-briefcase-fill"></i> Kinh nghiệm chuyên môn
+                    </h3>
+                    <div class="d-grid qualification__content">
+                        <!-- Experience 1-->
+                        <div class="qualification__item">
+                            <h3 class="qualification__title">Freelance software Developer</h3>
+                            <p class="qualification__description">Tôi là một lập trình viên đam mê phát triển phần mềm và luôn hướng đến việc tạo ra các giải pháp sáng tạo, hiệu quả để giải quyết các vấn đề thực tế. Tôi đặc biệt quan tâm đến việc xây dựng ứng dụng web và tối ưu hóa các quy
+                                trình bằng công nghệ. Tôi luôn sẵn sàng học hỏi, đón nhận thử thách mới và tham gia vào các dự án để phát triển kỹ năng của mình.
+                            </p>
+                            <span class="qualification__date">Từ năm 2020 đến nay</span>
+                        </div>
+                    </div>
+                </div>
+                <!--============== Education ============-->
+                <div class="qualification__wrapper">
+                    <h3 class="qualification__name">
+                        <i class="ri-booklet-fill"></i> Học vấn
+                    </h3>
+                    <div class="d-grid qualification__content">
+                        <!-- University -->
+                        <div class="qualification__item">
+                            <h3 class="qualification__title">Sinh viên ngành Công nghệ Thông tin</h3>
+                            <h4 class="qualification__title">Nguyen Tat Thanh University</h4>
+                            <p class="qualification__description">
+                                Tôi đã hoàn thành chương trình đào tạo chuyên ngành Công nghệ Thông tin và hiện đang chờ nhận bằng tốt nghiệp. Trong quá trình học tập, tôi đã xây dựng nền tảng vững chắc về lập trình, cấu trúc dữ liệu, kỹ thuật phần mềm và phát triển web. Bên cạnh đó,
+                                tôi đã tham gia các dự án thực tế giúp nâng cao kỹ năng kỹ thuật cũng như khả năng làm việc nhóm.
+                            </p>
+                            <span class="qualification__date">Dự kiến tốt nghiệp năm 2026</span>
+                        </div>
+
+                        <!-- High School -->
+                        <div class="qualification__item">
+                            <h3 class="qualification__title">Trường cấp 3</h3>
+                            <h4 class="qualification__title">Ngô Gia Tự</h4>
+                            <p class="qualification__description">
+                                Tôi đã hoàn thành chương trình trung học phổ thông theo định hướng khoa học tự nhiên, từ đó hình thành niềm đam mê và sự quan tâm sớm đến lĩnh vực máy tính và công nghệ.
+                            </p>
+                            <span class="qualification__date">Tốt nghiệp: 2021 </span>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+        <!--=================== Services ====================-->
+        <section id="services" class="section services" style="padding: 80px 0; background-color: inherit;">
+            <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
+                <h2 style="font-size: 32px; font-weight: bold; text-align: center; color: white; margin-bottom: 32px;">
+                    My Services
+                </h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px;">
+                    <!-- Front-End Development -->
+                    <div style="background-color: black; padding: 24px; border-radius: 8px;">
+                        <div style="display: flex; justify-content: center; margin-bottom: 16px;">
+                            <i class="ri-layout-4-fill" style="font-size: 40px; color: #4299e1;"></i>
+                        </div>
+                        <h3 style="text-align: center; color: white;">Phát triển Front-End</h3>
+                        <p style="color: #718096; text-align: center;">Xây dựng giao diện responsive, thân thiện với người dùng bằng HTML, CSS, JavaScript.</p>
+                    </div>
+
+                    <!-- UI/UX Design 
+                    <div style="background-color: black; padding: 24px; border-radius: 8px;">
+                        <div style="display: flex; justify-content: center; margin-bottom: 16px;">
+                            <i class="ri-pen-nib-fill" style="font-size: 40px; color: #9f7aea;"></i>
+                        </div>
+                        <h3 style="text-align: center; color: white;">UI/UX Design</h3>
+                        <p style="color: #718096; text-align: center;">Designing clean, engaging interfaces that enhance user experience using tools like Figma, Adobe XD, and Canva.</p>
+                    </div>-->
+
+                    <!-- Web Development Projects -->
+                    <div style="background-color: black; padding: 24px; border-radius: 8px;">
+                        <div style="display: flex; justify-content: center; margin-bottom: 16px;">
+                            <i class="ri-code-s-slash-line" style="font-size: 40px; color: #48bb78;"></i>
+                        </div>
+                        <h3 style="text-align: center; color: white;">Dự án Phát triển Web</h3>
+                        <p style="color: #718096; text-align: center;">Xây dựng website và ứng dụng web hoàn chỉnh từ đầu, tích hợp phần front-end và các chức năng back-end cơ bản.</p>
+                    </div>
+
+                    <!-- Team Collaboration -->
+                    <div style="background-color: black; padding: 24px; border-radius: 8px;">
+                        <div style="display: flex; justify-content: center; margin-bottom: 16px;">
+                            <i class="ri-group-fill" style="font-size: 40px; color: #00bcd4;"></i>
+                        </div>
+                        <h3 style="text-align: center; color: white;">Làm việc nhóm & Hợp tác dự án</h3>
+                        <p style="color: #718096; text-align: center;">Có kinh nghiệm làm việc trong các dự án nhóm sử dụng Git, GitHub và quy trình Agile.</p>
+                    </div>
+
+                    <!-- Continuous Learning -->
+                    <div style="background-color: black; padding: 24px; border-radius: 8px;">
+                        <div style="display: flex; justify-content: center; margin-bottom: 16px;">
+                            <i class="ri-lightbulb-line" style="font-size: 40px; color: #facc15;"></i>
+                        </div>
+                        <h3 style="text-align: center; color: white;">Giải quyết vấn đề & Học hỏi</h3>
+                        <p style="color: #718096; text-align: center;">Có tư duy logic tốt và đam mê học hỏi các công nghệ mới để liên tục nâng cao kỹ năng phát triển phần mềm.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        </div>
+        </div>
+        </section>
+
+
+        <!--=================== Projects ====================-->
+        <section id="project" class="section project">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Dự án</h2>
+                    <span class="section__subtitle">Dự án tôi đã tham gia</span>
+                </div>
+                <div class="d-grid project__wrapper">
+                    <!--============== Hobby 1 =============-->
+                    <div class="project__content">
+                        <img src="assets/img/web.png" alt="Fishing" class="project__img">
+                        <h3 class="project__title">Drowsiness Detection</h3>
+                        <p class="project__description">Phát hiện trạng thái ngủ gật của tài xế khi lái xe.</p>
+                    </div>
+                    <!--============== Hobby 2 =============-->
+                    <div class="project__content">
+                        <img src="assets/img/team.jpg" alt="Gaming" class="project__img">
+                        <h3 class="project__title">Nhóm của tôi</h3>
+                        <p class="project__description">Tham gia đề tài nghiên cứu: Driver Drowsiness Detection and Alert System Based on Facial Images Using Deep Learning. Dự án ứng dụng Deep Learning để phát hiện dấu hiệu buồn ngủ của tài xế thông qua hình ảnh khuôn mặt, góp phần
+                            hỗ trợ cảnh báo sớm và nâng cao an toàn khi lái xe.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!--=================== Contact ====================-->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="d-grid contact__wrapper">
+                    <div class="contact__content">
+                        <h2 class="contact__title">Bạn muốn hợp tác cùng tôi? Hãy kết nối với tôi nhé.</h2>
+                        <p class="contact__description">
+                            Bạn đang tìm một Software Developer cho đội ngũ của mình? Tôi rất mong có cơ hội được tham gia và đóng góp vào các dự án thực tế. Hiện tại tôi đang trong quá trình tìm kiếm cơ hội làm việc, nơi tôi có thể áp dụng kiến thức về lập trình và tiếp tục phát
+                            triển kỹ năng của mình. Hãy liên hệ với tôi thông qua thông tin bên dưới. Dù là cơ hội thực tập, vị trí fresher/junior, hay cơ hội tham gia vào các dự án phần mềm, tôi đều rất sẵn sàng trao đổi. Tôi sẽ phản hồi sớm nhất có
+                            thể và hy vọng sớm được làm việc cùng bạn.
+                        </p>
+                        <p class="contact__description" style="margin-top: 15px; font-weight: bold; color: #32a852;">
+                            📞 Hãy liên hệ với tôi nhé: <a href="tel:0941752007" style="color: #32a852; text-decoration: none;">0941752007</a>
+                        </p>
+                        <p class="contact__description" style="margin-top: 15px; font-weight: bold; color: #32a852;">
+                            ✉ Gmail: <a href="tel:0941752007" style="color: #32a852; text-decoration: none;">phamtrungtin5824@gmail.com</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <!--=================== footer ====================-->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="d-grid footer__wrapper" style="display:flex;justify-content:center; align-items:center; text-align:center;">
+                <div class="footer__content">
+                    <h4 class="footer__title">Follow Me</h4>
+                    <ul class="footer__social-list">
+                        <!-- Gmail -->
+                        <li class="footer__social-item">
+                            <a href="mailto:phamtrungtin5824@gmail.com" target="_blank" class="footer__social-link">
+                                <i class="fa-regular fa-envelope fa-beat-fade"></i>
+                            </a>
+                        </li>
+
+                        <!-- Facebook -->
+                        <li class="footer__social-item">
+                            <a href="https://www.facebook.com/pham.tin.739065" target="_blank" class="footer__social-link">
+                                <i class="fa-brands fa-facebook fa-beat-fade"></i>
+                            </a>
+                        </li>
+
+                        <!-- Instagram -->
+                        <li class="footer__social-item">
+                            <a href="https://www.instagram.com/p_tins1/" target="_blank" class="footer__social-link">
+                                <i class="fa-brands fa-instagram fa-beat-fade"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer__copyright">&copy; 2025 Pham Trung Tin. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <!--=================== SwiperJS  ====================-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+
+    <!--=================== ScrollReveal ==================-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!--=================== Main JS ====================-->
+    <script src="assets/js/main.js"></script>
+
+    <div id="imageModal" class="image-modal">
+        <span class="image-modal-close">&times;</span>
+        <img class="image-modal-content" id="modalImg">
+    </div>
+
+    <img src="image1.jpg" class="zoom-img" />
+
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <script>
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("modalImg");
+        const images = document.querySelectorAll(".project__img");
+        const closeBtn = document.querySelector(".image-modal-close");
+
+        images.forEach(img => {
+            img.onclick = function() {
+                modal.style.display = "block";
+                modalImg.src = this.src;
+            }
+        });
+
+        closeBtn.onclick = function() {
+            modal.style.display = "none";
+        }
+
+        modal.onclick = function(e) {
+            if (e.target === modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
+
+<script>
+    const typewriterTexts = [
+        "Frontend Web Developer",
+        "Software Engineer",
+        "Full Stack Developer",
+        "Creative Problem Solver",
+    ];
+
+    let currentTextIndex = 0;
+    let charIndex = 0;
+
+    const typewriterElement = document.getElementById("typewriter");
+
+    function typeEffect() {
+        // Get the current text
+        const currentText = typewriterTexts[currentTextIndex];
+
+        // Update the text content with the next character
+        typewriterElement.textContent = currentText.slice(0, charIndex);
+
+        // Increment the character index
+        charIndex++;
+
+        // If the full text has been typed, pause and then switch to the next text
+        if (charIndex > currentText.length) {
+            setTimeout(() => {
+                charIndex = 0; // Reset character index
+                currentTextIndex = (currentTextIndex + 1) % typewriterTexts.length; // Move to next text
+            }, 2000); // Pause before switching
+        }
+
+        // Continue typing every 100ms
+        setTimeout(typeEffect, 100);
+    }
+
+    // Start the typewriter effect
+    typeEffect();
+</script>
